@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mi alimentación NZ</title>
+  <meta name="description" content="Ideas de comidas diarias y semanales con alimentos de supermercados de Nueva Zelanda, macros, micronutrientes y presupuesto semanal.">
+  <meta name="theme-color" content="#1d4a33">
+  <!-- use-credentials: deja leer el manifiesto cuando la app está protegida con Cloudflare Access -->
+  <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Alimentación">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Mi alimentación NZ</h1>
+      <p class="sub" id="resumen">Cargando tu semana…</p>
+      <div class="presu" id="presu"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Secciones">
+    <div class="wrap tabrow" role="tablist">
+      <button role="tab" data-vista="dia">Día</button>
+      <button role="tab" data-vista="semana">Semana</button>
+      <button role="tab" data-vista="compras">Compras</button>
+      <button role="tab" data-vista="alimentos">Alimentos</button>
+      <button role="tab" data-vista="ajustes">Ajustes</button>
+    </div>
+  </nav>
+
+  <main class="wrap" id="vista" tabindex="-1"></main>
+
+  <footer class="wrap pie">
+    <p>Precios de referencia de la tienda online de Pak'nSave (diciembre 2026), ajustados por supermercado según la encuesta de precios de Consumer NZ (junio 2026). Los marcados con ≈ son estimados: edítalos con el precio de tu tienda.</p>
+    <p>Nutrición: valores aproximados de tablas de composición; revisa siempre la etiqueta. FODMAP: porciones de referencia aproximadas basadas en Monash University; confírmalas en la app de Monash. Esta app no reemplaza la indicación de un médico o nutricionista.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/alimentos.js"></script>
+  <script src="data/comidas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
